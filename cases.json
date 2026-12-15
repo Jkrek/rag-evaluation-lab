@@ -1,0 +1,18 @@
+[
+  ["How many days should we archive inspection images?", ["archive"]],
+  ["When should we clean the camera lens?", ["optics"]],
+  ["What is the calibration tile replacement interval?", ["reference"]],
+  ["When do we pause scoring?", ["drift"]],
+  ["How can we resume scoring?", ["restart"]],
+  ["Who handles disputed labels?", ["escalation"]],
+  ["How many accepted cartons per shift?", ["audit"]],
+  ["How long should we keep model snapshots?", ["backup"]],
+  ["Who approves deploying a new model?", ["release"]],
+  ["Where do damaged cartons go?", ["quarantine"]],
+  ["Photo retention duration?", ["archive"]],
+  ["How often do we wipe the optics?", ["optics"]],
+  ["Where should broken boxes go?", ["quarantine"]],
+  ["Who resolves annotation disagreements?", ["escalation"]],
+  ["What are the rules for inspection images and model snapshots?", ["archive","backup"]],
+  ["What is the cafeteria menu?", []]
+]
