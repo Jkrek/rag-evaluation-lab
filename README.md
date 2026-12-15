@@ -53,3 +53,9 @@ The adapter sends the question and retrieved text to localhost. The report recor
 - Retrieval averages cover the 15 answerable questions. Precision divides by two even if fewer results return. Recall divides by expected source count.
 - The answer contract requires one verbatim passage per line. Unsupported lines are flagged, including valid paraphrases. Exact correctness additionally requires every expected passage and no extra ones. This is a conservative hallucination check for extractive tasks.
 - CI runs offline tests, compares both strategies and saves both reports. A newly wrong answer, newly unsupported answer or loss of recall fails comparison. The local model adapter is mocked in CI. For deployment, use a larger held-out corpus, repeat stochastic trials and validate the grader against human annotations.
+
+## Independent QA benchmark
+
+Run `pip install torch==2.7.0 -r requirements-eval.txt` then `python squad_eval.py`. The first run downloads [SQuAD v1.1 development data](https://rajpurkar.github.io/SQuAD-explorer/) (Rajpurkar et al.) and [FLAN-T5 Small](https://huggingface.co/google/flan-t5-small). Each retriever searches 500 randomly sampled passages for the same 100 questions (seed 42). The generator sees only the top passage, truncated to fit 512 tokens including the prompt.
+
+The report separates top-two passage recall, normalized exact answer match and the share of predictions absent from the context. Absence is a diagnostic, not proof of hallucination. The packaging vocabulary stays frozen. This checks transfer to a different domain, with no guarantee that the public questions were unseen during model training.
