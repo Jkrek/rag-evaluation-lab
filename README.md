@@ -4,6 +4,10 @@
 
 ![Trace retrieval and answer completeness on two questions](demo.gif)
 
+## Does the vocabulary transfer?
+
+On [100 SQuAD questions over 500 passages](https://github.com/Jkrek/rag-evaluation-lab/actions/runs/49469170725), both BM25 and hybrid search reached **87% recall@2**. With the top passage, FLAN-T5 Small matched a reference answer exactly on **50%** of questions for each system. The packaging glossary helped on its own examples but offered no aggregate gain here. The experiment uses the same generator and queries for both retrievers. [Run data and model revision](benchmarks/squad.json)
+
 ## Two-minute demo
 
 ```bash

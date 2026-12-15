@@ -1,0 +1,19 @@
+{
+  "sha256": "95aa6a52d5d6a735563366753ca50492a658031da74f301ac5238b03966972c9",
+  "model": "google/flan-t5-small",
+  "revision": "0fc9ddf78a1e988dac52e2dac162b0ede4fd74ab",
+  "passages": 500,
+  "questions": 100,
+  "bm25": {
+    "recall_at_2": 0.87,
+    "exact_match": 0.5,
+    "absent_span": 0.06,
+    "median_ms": 147.64324799999784
+  },
+  "hybrid": {
+    "recall_at_2": 0.87,
+    "exact_match": 0.5,
+    "absent_span": 0.06,
+    "median_ms": 155.4262995000002
+  }
+}
