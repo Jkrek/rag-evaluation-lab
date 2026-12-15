@@ -2,6 +2,8 @@
 
 **Did the retriever miss the evidence, or did the generator leave it out?** This small regression suite separates retrieval, quoted support and answer completeness. Run it offline with Python 3.11+ or connect a local chat model.
 
+![Trace retrieval and answer completeness on two questions](demo.gif)
+
 ## Two-minute demo
 
 ```bash
